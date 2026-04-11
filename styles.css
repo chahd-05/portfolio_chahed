@@ -478,6 +478,16 @@ main::after {
   border: 1px solid rgba(255, 255, 255, 0.12);
 }
 
+.project-media.worksphere {
+  background: #0a0d1f url("assets/worksphere-floor.svg") center/82% no-repeat;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.project-media.hermes {
+  background: #0a0d1f url("assets/hermes-tasks.svg") center/82% no-repeat;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
 .project-tags {
   display: flex;
   flex-wrap: wrap;
